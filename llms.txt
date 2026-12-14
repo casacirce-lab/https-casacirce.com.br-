@@ -1,6 +1,6 @@
 # Casa Circe
 
-> Consultoria de marca e marketing digital para empresas em crescimento, com sede em São Paulo. Une estratégia de marca e execução digital com um método próprio, a Espiral Estratégica, validado pelo Mapa de Coerência. Ver o invisível. Transformar o impossível.
+> Consultoria de marca e marketing digital para empresas em crescimento, com sede em São Paulo. Une estratégia de marca e marketing digital com um método próprio, a Espiral Estratégica, validado pelo Mapa de Coerência. Ver o invisível. Transformar o impossível.
 
 ## Páginas principais
 - [O que fazemos](https://casacirce.com.br/o-que-fazemos): quatro frentes de trabalho (Estratégia de Marca, Presença e Aquisição, Relacionamento e Retenção, Gestão e Orquestração) com um só fio condutor.
@@ -8,6 +8,19 @@
 - [Cases](https://casacirce.com.br/cases): BASF Agro, Remessa Online, Printi, Unico e Consórcio Kawasaki.
 - [Quem somos](https://casacirce.com.br/quem-somos): a origem da Casa Circe e quem faz a consultoria.
 - [Vamos conversar](https://casacirce.com.br/vamos-conversar): contato.
+
+## Frentes de trabalho
+- [Estratégia de Marca](https://casacirce.com.br/frente-estrategia-de-marca): Diagnóstico, Plataforma de Marca, identidade e Kit de Marca para IA: o que a sua marca acredita, promete e fala, decidido antes do próximo post.
+- [Presença e Aquisição](https://casacirce.com.br/frente-presenca-e-aquisicao): Social, SEO e GEO, mídia de performance e site: sua marca aparece onde o cliente procura, com a mesma mensagem em todos os canais.
+- [Relacionamento e Retenção](https://casacirce.com.br/frente-relacionamento-e-retencao): CRM, réguas automatizadas, WhatsApp e painéis de retenção para que quem já comprou de você volte, indique e compre de novo.
+- [Gestão e Orquestração](https://casacirce.com.br/frente-gestao-e-orquestracao): Gestão da operação digital, coordenação de times e agências e CMO fracionado: alguém cuidando para que tudo aponte para o mesmo lugar.
+
+## Cases
+- [BASF Agro](https://casacirce.com.br/case-basf-agro): Como a BASF Agro foi da 4ª para a 1ª posição em relevância digital do agro em 6 meses, com proximidade como decisão de marca, SEO e CRM.
+- [Consórcio Kawasaki](https://casacirce.com.br/case-consorcio-kawasaki): Mídia reorganizada em torno da qualidade do contato: o custo por contato do Consórcio Kawasaki caiu de R$ 38 para R$ 6 em 3 meses, com recorde de vendas.
+- [Printi](https://casacirce.com.br/case-printi): Estratégia de marca como base de cada decisão de comunicação: a Printi dobrou o brand awareness em 6 meses e abriu caminho para novos canais.
+- [Remessa Online](https://casacirce.com.br/case-remessa-online): Educação sobre a marca, o tamanho da empresa e a regulação do câmbio construiu confiança e levou o churn da Remessa Online de 86% para 10%.
+- [Unico](https://casacirce.com.br/case-unico): A primeira campanha 360 da Unico: R$ 2,9 milhões em valorização de mídia sobre R$ 1,1 milhão investido e a 1ª página do Google para identidade digital.
 
 ## Artigos sobre marca e marketing
 - [Por que duas empresas com o mesmo custo cobram preços tão diferentes](https://casacirce.com.br/artigo-mesmo-custo-precos-diferentes): o que a marca faz com o preço e três números para acompanhar.
